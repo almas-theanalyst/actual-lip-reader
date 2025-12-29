@@ -1,0 +1,6 @@
+streamlit
+opencv-python
+tensorflow
+mediapipe
+googletrans==4.0.0-rc1
+numpy<2.0
